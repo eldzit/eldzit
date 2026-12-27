@@ -42,7 +42,7 @@ HandsFree builds on the developer's earlier Eldzit Android voice-assistant work.
 
 ## Current development status
 
-- [x] Separate public project repository created.
+- [x] Existing empty public GitHub repository repurposed as the HandsFree project workspace.
 - [x] One-tap conversation activation added to a dedicated development branch of the original codebase; Android CI and device verification are pending.
 - [ ] Minimal Android source migration.
 - [ ] End-to-end MVP verification on a physical Android device.
